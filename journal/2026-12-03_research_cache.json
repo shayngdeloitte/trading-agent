@@ -125,7 +125,7 @@
       "pct_change": 0.11,
       "trend": "bullish \u2014 above both MAs",
       "news": "Apple Announces Winners of the 2026 App Store Awards; Apple Denied Appeal in Apple Pay Antitrust Class Action; Apple Joins Tech Industry Call for Post-Quantum Cryptography Migration",
-      "notes": "",
+      "notes": "Hold \u2014 position open, no exit signal",
       "position": {
         "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
         "symbol": "AAPL",
@@ -176,5 +176,45 @@
         "change_today": "-0.01748"
       }
     }
-  }
+  },
+  "trades": [
+    {
+      "time": "14:40",
+      "symbol": "SPY",
+      "action": "SELL",
+      "qty": 19,
+      "price": 728.87,
+      "reasoning": "Price $730.33 crossed below SMA20 $753.75"
+    },
+    {
+      "time": "14:40",
+      "symbol": "QQQ",
+      "action": "SELL",
+      "qty": 13,
+      "price": 658.25,
+      "reasoning": "Stop loss triggered: -9.8% from entry"
+    },
+    {
+      "time": "14:40",
+      "symbol": "NVDA",
+      "action": "SELL",
+      "qty": 35,
+      "price": 150.56,
+      "reasoning": "Stop loss triggered: -33.7% from entry"
+    },
+    {
+      "time": "14:40",
+      "symbol": "MSFT",
+      "action": "SELL",
+      "qty": 14,
+      "price": 507.48,
+      "reasoning": "Price $508.5 crossed below SMA20 $526.22"
+    }
+  ],
+  "closed": [
+    "SPY",
+    "QQQ",
+    "NVDA",
+    "MSFT"
+  ]
 }
