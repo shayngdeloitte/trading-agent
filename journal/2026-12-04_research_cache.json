@@ -1,0 +1,108 @@
+{
+  "portfolio": {
+    "cash": 84365.02,
+    "total_value": 98197.13,
+    "positions": [
+      {
+        "symbol": "AAPL",
+        "qty": 22,
+        "avg_price": 348.949545
+      },
+      {
+        "symbol": "MSFT",
+        "qty": 14,
+        "avg_price": 499.485714
+      }
+    ]
+  },
+  "research": {
+    "SPY": {
+      "sma20": 751.34,
+      "sma50": 761.68,
+      "last_close": 715.84,
+      "pct_change": -1.98,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "No recent news",
+      "notes": "",
+      "position": null
+    },
+    "QQQ": {
+      "sma20": 683.37,
+      "sma50": 713.09,
+      "last_close": 645.1,
+      "pct_change": -2.19,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
+      "notes": "",
+      "position": null
+    },
+    "NVDA": {
+      "sma20": 185.73,
+      "sma50": 208.86,
+      "last_close": 145.99,
+      "pct_change": -3.23,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang; NVIDIA CEO Comments on New Chip Export Rules; Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
+      "notes": "",
+      "position": null
+    },
+    "AAPL": {
+      "sma20": 347.78,
+      "sma50": 341.63,
+      "last_close": 349.08,
+      "pct_change": -0.91,
+      "trend": "bullish \u2014 above both MAs",
+      "news": "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs; Apple Announces Winners of the 2026 App Store Awards; Apple Denied Appeal in Apple Pay Antitrust Class Action",
+      "notes": "",
+      "position": {
+        "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
+        "symbol": "AAPL",
+        "exchange": "NASDAQ",
+        "asset_class": "us_equity",
+        "asset_marginable": true,
+        "qty": "22",
+        "qty_available": "22",
+        "avg_entry_price": "348.949545",
+        "side": "long",
+        "market_value": "7576.8",
+        "cost_basis": "7676.88999",
+        "unrealized_pl": "-100.08999",
+        "unrealized_plpc": "-0.01304",
+        "unrealized_intraday_pl": "-53.9",
+        "unrealized_intraday_plpc": "-0.00706",
+        "current_price": "344.4",
+        "lastday_price": "346.85",
+        "change_today": "-0.00706"
+      }
+    },
+    "MSFT": {
+      "sma20": 525.07,
+      "sma50": 520.1,
+      "last_close": 498.45,
+      "pct_change": -1.98,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Microsoft Dynamics 365 Recognized as a Champion in 2026 ERP Emotional Footprint Report; American Council of the Blind and Microsoft Collaborate on Accessibility Training; CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment",
+      "notes": "",
+      "position": {
+        "asset_id": "b6d1aa75-5c9c-4353-a305-9e2caa1925ab",
+        "symbol": "MSFT",
+        "exchange": "NASDAQ",
+        "asset_class": "us_equity",
+        "asset_marginable": true,
+        "qty": "14",
+        "qty_available": "14",
+        "avg_entry_price": "499.485714",
+        "side": "long",
+        "market_value": "6255.97",
+        "cost_basis": "6992.799996",
+        "unrealized_pl": "-736.829996",
+        "unrealized_plpc": "-0.10537",
+        "unrealized_intraday_pl": "-283.57",
+        "unrealized_intraday_plpc": "-0.04336",
+        "current_price": "446.855",
+        "lastday_price": "467.11",
+        "change_today": "-0.04336"
+      }
+    }
+  }
+}
