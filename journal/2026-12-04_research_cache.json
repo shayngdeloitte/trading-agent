@@ -23,7 +23,7 @@
       "pct_change": -1.98,
       "trend": "bearish \u2014 below both MAs",
       "news": "No recent news",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "QQQ": {
@@ -33,7 +33,7 @@
       "pct_change": -2.19,
       "trend": "bearish \u2014 below both MAs",
       "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "NVDA": {
@@ -43,7 +43,7 @@
       "pct_change": -3.23,
       "trend": "bearish \u2014 below both MAs",
       "news": "US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang; NVIDIA CEO Comments on New Chip Export Rules; Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "AAPL": {
@@ -53,7 +53,7 @@
       "pct_change": -0.91,
       "trend": "bullish \u2014 above both MAs",
       "news": "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs; Apple Announces Winners of the 2026 App Store Awards; Apple Denied Appeal in Apple Pay Antitrust Class Action",
-      "notes": "",
+      "notes": "Hold \u2014 position open, no exit signal",
       "position": {
         "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
         "symbol": "AAPL",
@@ -104,5 +104,18 @@
         "change_today": "-0.04336"
       }
     }
-  }
+  },
+  "trades": [
+    {
+      "time": "20:27",
+      "symbol": "MSFT",
+      "action": "SELL",
+      "qty": 14,
+      "price": 497.45,
+      "reasoning": "Price $498.45 crossed below SMA20 $525.07"
+    }
+  ],
+  "closed": [
+    "MSFT"
+  ]
 }
