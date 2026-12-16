@@ -23,7 +23,7 @@
       "pct_change": 0.96,
       "trend": "mixed \u2014 between MAs",
       "news": "No recent news",
-      "notes": "",
+      "notes": "Hold \u2014 no signal",
       "position": null
     },
     "QQQ": {
@@ -33,7 +33,7 @@
       "pct_change": 1.84,
       "trend": "mixed \u2014 between MAs",
       "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
-      "notes": "",
+      "notes": "Hold \u2014 no signal",
       "position": null
     },
     "NVDA": {
@@ -43,7 +43,7 @@
       "pct_change": 2.86,
       "trend": "bearish \u2014 below both MAs",
       "news": "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack; Rapid7 Integrates NVIDIA Garak into Metasploit Framework; Tech Investor Dan Niles Liquidates NVIDIA Position",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "AAPL": {
@@ -53,7 +53,7 @@
       "pct_change": -0.4,
       "trend": "bullish \u2014 above both MAs",
       "news": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory; Apple Expands Siri AI Capabilities and Language Support; UK Regulator Finds Apple Effectively Executing App Store Commitments",
-      "notes": "",
+      "notes": "Hold \u2014 position open, no exit signal",
       "position": {
         "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
         "symbol": "AAPL",
@@ -104,5 +104,18 @@
         "change_today": "0.00272"
       }
     }
-  }
+  },
+  "trades": [
+    {
+      "time": "20:52",
+      "symbol": "MSFT",
+      "action": "SELL",
+      "qty": 14,
+      "price": 474.34,
+      "reasoning": "Price $475.29 crossed below SMA20 $511.99"
+    }
+  ],
+  "closed": [
+    "MSFT"
+  ]
 }
