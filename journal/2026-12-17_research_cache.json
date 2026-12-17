@@ -1,0 +1,108 @@
+{
+  "portfolio": {
+    "cash": 84365.02,
+    "total_value": 97781.27,
+    "positions": [
+      {
+        "symbol": "AAPL",
+        "qty": 22,
+        "avg_price": 348.949545
+      },
+      {
+        "symbol": "MSFT",
+        "qty": 14,
+        "avg_price": 499.485714
+      }
+    ]
+  },
+  "research": {
+    "SPY": {
+      "sma20": 735.8,
+      "sma50": 755.29,
+      "last_close": 738.85,
+      "pct_change": -0.04,
+      "trend": "mixed \u2014 between MAs",
+      "news": "No recent news",
+      "notes": "",
+      "position": null
+    },
+    "QQQ": {
+      "sma20": 660.5,
+      "sma50": 701.44,
+      "last_close": 666.21,
+      "pct_change": -0.59,
+      "trend": "mixed \u2014 between MAs",
+      "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
+      "notes": "",
+      "position": null
+    },
+    "NVDA": {
+      "sma20": 161.72,
+      "sma50": 197.95,
+      "last_close": 151.83,
+      "pct_change": -3.14,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls; Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan; House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
+      "notes": "",
+      "position": null
+    },
+    "AAPL": {
+      "sma20": 351.24,
+      "sma50": 344.33,
+      "last_close": 351.07,
+      "pct_change": -0.03,
+      "trend": "mixed \u2014 between MAs",
+      "news": "Researchers Identify New iOS Malware Targeting Keychain and Apple Notes; Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory; Apple Expands Siri AI Capabilities and Language Support",
+      "notes": "",
+      "position": {
+        "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
+        "symbol": "AAPL",
+        "exchange": "NASDAQ",
+        "asset_class": "us_equity",
+        "asset_marginable": true,
+        "qty": "22",
+        "qty_available": "22",
+        "avg_entry_price": "348.949545",
+        "side": "long",
+        "market_value": "7245.26",
+        "cost_basis": "7676.88999",
+        "unrealized_pl": "-431.62999",
+        "unrealized_plpc": "-0.05622",
+        "unrealized_intraday_pl": "60.72",
+        "unrealized_intraday_plpc": "0.00845",
+        "current_price": "329.33",
+        "lastday_price": "326.57",
+        "change_today": "0.00845"
+      }
+    },
+    "MSFT": {
+      "sma20": 509.78,
+      "sma50": 518.42,
+      "last_close": 476.65,
+      "pct_change": 0.29,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit; Microsoft Discloses Security Incidents Involving Azure AI Agents; Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
+      "notes": "",
+      "position": {
+        "asset_id": "b6d1aa75-5c9c-4353-a305-9e2caa1925ab",
+        "symbol": "MSFT",
+        "exchange": "NASDAQ",
+        "asset_class": "us_equity",
+        "asset_marginable": true,
+        "qty": "14",
+        "qty_available": "14",
+        "avg_entry_price": "499.485714",
+        "side": "long",
+        "market_value": "6170.99",
+        "cost_basis": "6992.799996",
+        "unrealized_pl": "-821.809996",
+        "unrealized_plpc": "-0.11752",
+        "unrealized_intraday_pl": "258.93",
+        "unrealized_intraday_plpc": "0.0438",
+        "current_price": "440.785",
+        "lastday_price": "422.29",
+        "change_today": "0.0438"
+      }
+    }
+  }
+}
