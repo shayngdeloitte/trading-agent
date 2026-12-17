@@ -23,7 +23,7 @@
       "pct_change": -0.04,
       "trend": "mixed \u2014 between MAs",
       "news": "No recent news",
-      "notes": "",
+      "notes": "Hold \u2014 no signal",
       "position": null
     },
     "QQQ": {
@@ -33,7 +33,7 @@
       "pct_change": -0.59,
       "trend": "mixed \u2014 between MAs",
       "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
-      "notes": "",
+      "notes": "Hold \u2014 no signal",
       "position": null
     },
     "NVDA": {
@@ -43,7 +43,7 @@
       "pct_change": -3.14,
       "trend": "bearish \u2014 below both MAs",
       "news": "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls; Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan; House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "AAPL": {
@@ -104,5 +104,27 @@
         "change_today": "0.0438"
       }
     }
-  }
+  },
+  "trades": [
+    {
+      "time": "17:45",
+      "symbol": "AAPL",
+      "action": "SELL",
+      "qty": 22,
+      "price": 350.37,
+      "reasoning": "Price $351.07 crossed below SMA20 $351.24"
+    },
+    {
+      "time": "17:45",
+      "symbol": "MSFT",
+      "action": "SELL",
+      "qty": 14,
+      "price": 475.7,
+      "reasoning": "Price $476.65 crossed below SMA20 $509.78"
+    }
+  ],
+  "closed": [
+    "AAPL",
+    "MSFT"
+  ]
 }
