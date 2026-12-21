@@ -1,0 +1,108 @@
+{
+  "portfolio": {
+    "cash": 84365.02,
+    "total_value": 98324.01,
+    "positions": [
+      {
+        "symbol": "AAPL",
+        "qty": 22,
+        "avg_price": 348.949545
+      },
+      {
+        "symbol": "MSFT",
+        "qty": 14,
+        "avg_price": 499.485714
+      }
+    ]
+  },
+  "research": {
+    "SPY": {
+      "sma20": 733.43,
+      "sma50": 752.92,
+      "last_close": 721.09,
+      "pct_change": -0.97,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "No recent news",
+      "notes": "",
+      "position": null
+    },
+    "QQQ": {
+      "sma20": 659.23,
+      "sma50": 696.32,
+      "last_close": 644.13,
+      "pct_change": -1.59,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
+      "notes": "",
+      "position": null
+    },
+    "NVDA": {
+      "sma20": 154.29,
+      "sma50": 192.84,
+      "last_close": 130.77,
+      "pct_change": -5.69,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China; Activist Investors Propose Board Changes at NVIDIA; European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
+      "notes": "",
+      "position": null
+    },
+    "AAPL": {
+      "sma20": 351.51,
+      "sma50": 344.9,
+      "last_close": 349.41,
+      "pct_change": 1.06,
+      "trend": "mixed \u2014 between MAs",
+      "news": "Apple Expands AirPods Hearing Aid Support to Mexico; Federal Judge Reduces Apple's Patent Damages Award to $2; Apple Inc. Legal Proceedings Regarding iOS 26 Leaks",
+      "notes": "",
+      "position": {
+        "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
+        "symbol": "AAPL",
+        "exchange": "NASDAQ",
+        "asset_class": "us_equity",
+        "asset_marginable": true,
+        "qty": "22",
+        "qty_available": "22",
+        "avg_entry_price": "348.949545",
+        "side": "long",
+        "market_value": "7533.13",
+        "cost_basis": "7676.88999",
+        "unrealized_pl": "-143.75999",
+        "unrealized_plpc": "-0.01873",
+        "unrealized_intraday_pl": "102.41",
+        "unrealized_intraday_plpc": "0.01378",
+        "current_price": "342.415",
+        "lastday_price": "337.76",
+        "change_today": "0.01378"
+      }
+    },
+    "MSFT": {
+      "sma20": 497.44,
+      "sma50": 515.66,
+      "last_close": 458.79,
+      "pct_change": 1.91,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Microsoft Announces Upcoming Security Exposure Management and Perception Tools; Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models; Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
+      "notes": "",
+      "position": {
+        "asset_id": "b6d1aa75-5c9c-4353-a305-9e2caa1925ab",
+        "symbol": "MSFT",
+        "exchange": "NASDAQ",
+        "asset_class": "us_equity",
+        "asset_marginable": true,
+        "qty": "14",
+        "qty_available": "14",
+        "avg_entry_price": "499.485714",
+        "side": "long",
+        "market_value": "6425.86",
+        "cost_basis": "6992.799996",
+        "unrealized_pl": "-566.939996",
+        "unrealized_plpc": "-0.08107",
+        "unrealized_intraday_pl": "95.76",
+        "unrealized_intraday_plpc": "0.01513",
+        "current_price": "458.99",
+        "lastday_price": "452.15",
+        "change_today": "0.01513"
+      }
+    }
+  }
+}
