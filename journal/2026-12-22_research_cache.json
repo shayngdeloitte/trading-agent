@@ -18,7 +18,7 @@
       "pct_change": -0.97,
       "trend": "bearish \u2014 below both MAs",
       "news": "No recent news",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "QQQ": {
@@ -28,7 +28,7 @@
       "pct_change": -1.59,
       "trend": "bearish \u2014 below both MAs",
       "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "NVDA": {
@@ -38,7 +38,7 @@
       "pct_change": -5.69,
       "trend": "bearish \u2014 below both MAs",
       "news": "CEO Jensen Huang Confirms Succession Plan for NVIDIA; US Congress Passes New Export Restrictions on Advanced Semiconductors; NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "AAPL": {
@@ -77,8 +77,21 @@
       "pct_change": 1.91,
       "trend": "bearish \u2014 below both MAs",
       "news": "Alphabet and Microsoft Targeted by Italian Competition Authority Probe; Microsoft Announces Upcoming Security Exposure Management and Perception Tools; Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     }
-  }
+  },
+  "trades": [
+    {
+      "time": "18:53",
+      "symbol": "AAPL",
+      "action": "SELL",
+      "qty": 22,
+      "price": 348.71,
+      "reasoning": "Price $349.41 crossed below SMA20 $351.51"
+    }
+  ],
+  "closed": [
+    "AAPL"
+  ]
 }
