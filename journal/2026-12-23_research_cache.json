@@ -18,7 +18,7 @@
       "pct_change": 0.48,
       "trend": "bearish \u2014 below both MAs",
       "news": "No recent news",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "QQQ": {
@@ -28,7 +28,7 @@
       "pct_change": 0.9,
       "trend": "bearish \u2014 below both MAs",
       "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "NVDA": {
@@ -38,7 +38,7 @@
       "pct_change": -0.76,
       "trend": "bearish \u2014 below both MAs",
       "news": "NVIDIA CEO Announces New Supply Chain Control Measures; NVIDIA Reports $70 Billion in 2026 AI Investments; SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "AAPL": {
@@ -48,7 +48,7 @@
       "pct_change": 1.34,
       "trend": "bullish \u2014 above both MAs",
       "news": "Apple Posts Government-Mandated Notice on South Korean App Store Violations; Apple Releases Security Updates for iOS and iPadOS; Apple Releases Security Updates for watchOS, visionOS, and tvOS",
-      "notes": "",
+      "notes": "Hold \u2014 position open, no exit signal",
       "position": {
         "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
         "symbol": "AAPL",
@@ -77,8 +77,10 @@
       "pct_change": 3.96,
       "trend": "bearish \u2014 below both MAs",
       "news": "Microsoft Resolves Xbox Service Outage; Microsoft Reports Ongoing Xbox Live Outage; Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     }
-  }
+  },
+  "trades": [],
+  "closed": []
 }
