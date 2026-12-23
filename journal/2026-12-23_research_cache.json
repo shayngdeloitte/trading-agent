@@ -1,0 +1,84 @@
+{
+  "portfolio": {
+    "cash": 90792.11,
+    "total_value": 98333.71,
+    "positions": [
+      {
+        "symbol": "AAPL",
+        "qty": 22,
+        "avg_price": 348.949545
+      }
+    ]
+  },
+  "research": {
+    "SPY": {
+      "sma20": 732.03,
+      "sma50": 752.1,
+      "last_close": 724.57,
+      "pct_change": 0.48,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "No recent news",
+      "notes": "",
+      "position": null
+    },
+    "QQQ": {
+      "sma20": 657.79,
+      "sma50": 694.59,
+      "last_close": 649.9,
+      "pct_change": 0.9,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
+      "notes": "",
+      "position": null
+    },
+    "NVDA": {
+      "sma20": 151.85,
+      "sma50": 190.86,
+      "last_close": 129.77,
+      "pct_change": -0.76,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "NVIDIA CEO Announces New Supply Chain Control Measures; NVIDIA Reports $70 Billion in 2026 AI Investments; SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
+      "notes": "",
+      "position": null
+    },
+    "AAPL": {
+      "sma20": 351.68,
+      "sma50": 345.21,
+      "last_close": 354.08,
+      "pct_change": 1.34,
+      "trend": "bullish \u2014 above both MAs",
+      "news": "Apple Posts Government-Mandated Notice on South Korean App Store Violations; Apple Releases Security Updates for iOS and iPadOS; Apple Releases Security Updates for watchOS, visionOS, and tvOS",
+      "notes": "",
+      "position": {
+        "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
+        "symbol": "AAPL",
+        "exchange": "NASDAQ",
+        "asset_class": "us_equity",
+        "asset_marginable": true,
+        "qty": "22",
+        "qty_available": "22",
+        "avg_entry_price": "348.949545",
+        "side": "long",
+        "market_value": "7541.6",
+        "cost_basis": "7676.88999",
+        "unrealized_pl": "-135.28999",
+        "unrealized_plpc": "-0.01762",
+        "unrealized_intraday_pl": "27.72",
+        "unrealized_intraday_plpc": "0.00369",
+        "current_price": "342.8",
+        "lastday_price": "341.54",
+        "change_today": "0.00369"
+      }
+    },
+    "MSFT": {
+      "sma20": 494.03,
+      "sma50": 515.01,
+      "last_close": 476.97,
+      "pct_change": 3.96,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Microsoft Resolves Xbox Service Outage; Microsoft Reports Ongoing Xbox Live Outage; Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
+      "notes": "",
+      "position": null
+    }
+  }
+}
