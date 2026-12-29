@@ -1,0 +1,84 @@
+{
+  "portfolio": {
+    "cash": 90792.11,
+    "total_value": 98339.87,
+    "positions": [
+      {
+        "symbol": "AAPL",
+        "qty": 22,
+        "avg_price": 348.949545
+      }
+    ]
+  },
+  "research": {
+    "SPY": {
+      "sma20": 722.51,
+      "sma50": 747.51,
+      "last_close": 697.4,
+      "pct_change": -1.13,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "No recent news",
+      "notes": "",
+      "position": null
+    },
+    "QQQ": {
+      "sma20": 649.01,
+      "sma50": 686.36,
+      "last_close": 631.77,
+      "pct_change": -1.32,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
+      "notes": "",
+      "position": null
+    },
+    "NVDA": {
+      "sma20": 143.73,
+      "sma50": 182.64,
+      "last_close": 123.54,
+      "pct_change": -3.02,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment; US Policy Developments Regarding AI Chip Export Controls; NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing",
+      "notes": "",
+      "position": null
+    },
+    "AAPL": {
+      "sma20": 349.15,
+      "sma50": 345.97,
+      "last_close": 332.58,
+      "pct_change": -1.75,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy; Apple Posts Government-Mandated Notice on South Korean App Store Violations; Apple Releases Security Updates for iOS and iPadOS",
+      "notes": "",
+      "position": {
+        "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
+        "symbol": "AAPL",
+        "exchange": "NASDAQ",
+        "asset_class": "us_equity",
+        "asset_marginable": true,
+        "qty": "22",
+        "qty_available": "22",
+        "avg_entry_price": "348.949545",
+        "side": "long",
+        "market_value": "7547.76",
+        "cost_basis": "7676.88999",
+        "unrealized_pl": "-129.12999",
+        "unrealized_plpc": "-0.01682",
+        "unrealized_intraday_pl": "-14.96",
+        "unrealized_intraday_plpc": "-0.00198",
+        "current_price": "343.08",
+        "lastday_price": "343.76",
+        "change_today": "-0.00198"
+      }
+    },
+    "MSFT": {
+      "sma20": 477.34,
+      "sma50": 509.32,
+      "last_close": 428.23,
+      "pct_change": -2.62,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus; Microsoft Unveils 2027 Foundational Outlook for Enterprise AI; UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
+      "notes": "",
+      "position": null
+    }
+  }
+}
