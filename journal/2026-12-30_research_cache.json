@@ -1,0 +1,59 @@
+{
+  "portfolio": {
+    "cash": 98341.02,
+    "total_value": 98341.02,
+    "positions": []
+  },
+  "research": {
+    "SPY": {
+      "sma20": 719.93,
+      "sma50": 745.78,
+      "last_close": 688.52,
+      "pct_change": -1.27,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "No recent news",
+      "notes": "",
+      "position": null
+    },
+    "QQQ": {
+      "sma20": 647.24,
+      "sma50": 683.77,
+      "last_close": 626.38,
+      "pct_change": -0.85,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
+      "notes": "",
+      "position": null
+    },
+    "NVDA": {
+      "sma20": 141.89,
+      "sma50": 180.24,
+      "last_close": 119.22,
+      "pct_change": -3.5,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Itau BBA Adjusts Price Target on NVIDIA Corporation; Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment; US Policy Developments Regarding AI Chip Export Controls",
+      "notes": "",
+      "position": null
+    },
+    "AAPL": {
+      "sma20": 347.89,
+      "sma50": 345.86,
+      "last_close": 327.67,
+      "pct_change": -1.48,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Yorkville Ives Reiterates Outperform Rating on Apple; Apple Announces New Year's Promotion in Japan Featuring Limited-Edition AirTags; Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy",
+      "notes": "",
+      "position": null
+    },
+    "MSFT": {
+      "sma20": 472.55,
+      "sma50": 507.27,
+      "last_close": 422.34,
+      "pct_change": -1.38,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Oracle Secures Financing for OpenAI AI Chips; Microsoft Included in Barron's 'Forgotten Forty' List for 2027; Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus",
+      "notes": "",
+      "position": null
+    }
+  }
+}
