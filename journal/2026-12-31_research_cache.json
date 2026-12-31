@@ -12,7 +12,7 @@
       "pct_change": 1.1,
       "trend": "bearish \u2014 below both MAs",
       "news": "No recent news",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "QQQ": {
@@ -22,7 +22,7 @@
       "pct_change": 2.02,
       "trend": "bearish \u2014 below both MAs",
       "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "NVDA": {
@@ -32,7 +32,7 @@
       "pct_change": 3.22,
       "trend": "bearish \u2014 below both MAs",
       "news": "Hyperscale Data Subsidiary Completes Installation of NVIDIA B300 Servers; Itau BBA Adjusts Price Target on NVIDIA Corporation; Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "AAPL": {
@@ -42,7 +42,7 @@
       "pct_change": -0.35,
       "trend": "bearish \u2014 below both MAs",
       "news": "Apple to Offer Free Repairs for iOS 18 Green Screen Issues; Apple General Counsel Jennifer Newstead Sells Shares Worth $853,715; Yorkville Ives Reiterates Outperform Rating on Apple",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     },
     "MSFT": {
@@ -52,8 +52,10 @@
       "pct_change": -0.17,
       "trend": "bearish \u2014 below both MAs",
       "news": "Microsoft AI Chief Warns of Potential AI Loss-of-Control Incident in 2027; Oracle Secures Financing for OpenAI AI Chips; Microsoft Included in Barron's 'Forgotten Forty' List for 2027",
-      "notes": "",
+      "notes": "Hold \u2014 below SMA20, no entry",
       "position": null
     }
-  }
+  },
+  "trades": [],
+  "closed": []
 }
