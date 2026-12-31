@@ -1,0 +1,59 @@
+{
+  "portfolio": {
+    "cash": 98341.02,
+    "total_value": 98341.02,
+    "positions": []
+  },
+  "research": {
+    "SPY": {
+      "sma20": 718.12,
+      "sma50": 744.12,
+      "last_close": 696.11,
+      "pct_change": 1.1,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "No recent news",
+      "notes": "",
+      "position": null
+    },
+    "QQQ": {
+      "sma20": 646.34,
+      "sma50": 681.36,
+      "last_close": 639.02,
+      "pct_change": 2.02,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Questcorp Mining and Riverside Resources Commence Phase 2B Drilling at La Union Project; Questcorp Mining and Riverside Resources Commence Phase 2B Exploration at La Union Project; Questcorp Mining Completes Acquisition of 100% Interest in North Island Copper Project",
+      "notes": "",
+      "position": null
+    },
+    "NVDA": {
+      "sma20": 140.26,
+      "sma50": 177.92,
+      "last_close": 123.06,
+      "pct_change": 3.22,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Hyperscale Data Subsidiary Completes Installation of NVIDIA B300 Servers; Itau BBA Adjusts Price Target on NVIDIA Corporation; Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
+      "notes": "",
+      "position": null
+    },
+    "AAPL": {
+      "sma20": 346.62,
+      "sma50": 345.72,
+      "last_close": 326.52,
+      "pct_change": -0.35,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Apple to Offer Free Repairs for iOS 18 Green Screen Issues; Apple General Counsel Jennifer Newstead Sells Shares Worth $853,715; Yorkville Ives Reiterates Outperform Rating on Apple",
+      "notes": "",
+      "position": null
+    },
+    "MSFT": {
+      "sma20": 468.32,
+      "sma50": 505.11,
+      "last_close": 421.64,
+      "pct_change": -0.17,
+      "trend": "bearish \u2014 below both MAs",
+      "news": "Microsoft AI Chief Warns of Potential AI Loss-of-Control Incident in 2027; Oracle Secures Financing for OpenAI AI Chips; Microsoft Included in Barron's 'Forgotten Forty' List for 2027",
+      "notes": "",
+      "position": null
+    }
+  }
+}
