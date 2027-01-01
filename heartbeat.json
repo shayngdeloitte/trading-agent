@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T01:22:36.186418Z",
-  "status": "ok",
-  "note": "End of day journal complete"
+  "timestamp": "2027-01-01T19:32:54.086952Z",
+  "status": "skipped",
+  "note": "Market closed. Next open: 2027-01-04T09:30:00-05:00. Skipping research."
 }
